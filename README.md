@@ -2,7 +2,7 @@
 
 ## Działająca aplikacja
 
-**https://WPISZ-ADRES.onrender.com**
+**https://ptasi-dziennik-4umu.onrender.com/**
 
 Wdrożenie: Render (Web Service, Python). Start: `python server.py $PORT` – konfiguracja w `render.yaml`.
 Darmowy plan usypia usługę po kilkunastu minutach bez ruchu; pierwsze wejście może trwać do minuty.
