@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: ptasi-dziennik
+    runtime: python
+    plan: free
+    buildCommand: "true"
+    startCommand: python server.py $PORT

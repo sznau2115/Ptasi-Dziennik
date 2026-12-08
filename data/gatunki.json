@@ -1,0 +1,98 @@
+[
+  {
+    "id": "wrobel",
+    "nazwa": "Wróbel",
+    "lacina": "Passer domesticus",
+    "obrazek": "img/ptaki/wrobel.svg"
+  },
+  {
+    "id": "bogatka",
+    "nazwa": "Sikora bogatka",
+    "lacina": "Parus major",
+    "obrazek": "img/ptaki/bogatka.svg"
+  },
+  {
+    "id": "kos",
+    "nazwa": "Kos",
+    "lacina": "Turdus merula",
+    "obrazek": "img/ptaki/kos.svg"
+  },
+  {
+    "id": "szpak",
+    "nazwa": "Szpak",
+    "lacina": "Sturnus vulgaris",
+    "obrazek": "img/ptaki/szpak.svg"
+  },
+  {
+    "id": "gil",
+    "nazwa": "Gil",
+    "lacina": "Pyrrhula pyrrhula",
+    "obrazek": "img/ptaki/gil.svg"
+  },
+  {
+    "id": "dzieciol",
+    "nazwa": "Dzięcioł duży",
+    "lacina": "Dendrocopos major",
+    "obrazek": "img/ptaki/dzieciol.svg"
+  },
+  {
+    "id": "bocian",
+    "nazwa": "Bocian biały",
+    "lacina": "Ciconia ciconia",
+    "obrazek": "img/ptaki/bocian.svg"
+  },
+  {
+    "id": "czapla",
+    "nazwa": "Czapla siwa",
+    "lacina": "Ardea cinerea",
+    "obrazek": "img/ptaki/czapla.svg"
+  },
+  {
+    "id": "sroka",
+    "nazwa": "Sroka",
+    "lacina": "Pica pica",
+    "obrazek": "img/ptaki/sroka.svg"
+  },
+  {
+    "id": "kawka",
+    "nazwa": "Kawka",
+    "lacina": "Corvus monedula",
+    "obrazek": "img/ptaki/kawka.svg"
+  },
+  {
+    "id": "wilga",
+    "nazwa": "Wilga",
+    "lacina": "Oriolus oriolus",
+    "obrazek": "img/ptaki/wilga.svg"
+  },
+  {
+    "id": "zimorodek",
+    "nazwa": "Zimorodek",
+    "lacina": "Alcedo atthis",
+    "obrazek": "img/ptaki/zimorodek.svg"
+  },
+  {
+    "id": "jerzyk",
+    "nazwa": "Jerzyk",
+    "lacina": "Apus apus",
+    "obrazek": "img/ptaki/jerzyk.svg"
+  },
+  {
+    "id": "mazurek",
+    "nazwa": "Mazurek",
+    "lacina": "Passer montanus",
+    "obrazek": "img/ptaki/mazurek.svg"
+  },
+  {
+    "id": "rudzik",
+    "nazwa": "Rudzik",
+    "lacina": "Erithacus rubecula",
+    "obrazek": "img/ptaki/rudzik.svg"
+  },
+  {
+    "id": "kowalik",
+    "nazwa": "Kowalik",
+    "lacina": "Sitta europaea",
+    "obrazek": "img/ptaki/kowalik.svg"
+  }
+]

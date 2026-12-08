@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1f4e3d">
+  <title>Ptasi Dziennik</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="logo">
+      <img src="icons/icon-192.png" alt="" width="36" height="36">
+      <h1>Ptasi Dziennik</h1>
+    </div>
+    <span id="status-sieci" class="znaczek">sprawdzam…</span>
+  </header>
+
+  <main>
+    <!-- ===================== APLIKACJA ===================== -->
+    <section class="card">
+      <h2>Nowa obserwacja</h2>
+      <form id="formularz" class="formularz">
+        <label>Gatunek
+          <select id="gatunek" required></select>
+        </label>
+        <label>Liczba ptaków
+          <input id="liczba" type="number" min="1" max="999" value="1" required>
+        </label>
+        <label>Miejsce
+          <input id="miejsce" type="text" maxlength="80" placeholder="np. Park Śląski" required>
+        </label>
+        <button type="submit">Zapisz obserwację</button>
+      </form>
+      <p id="komunikat" class="komunikat" role="status"></p>
+    </section>
+
+    <section class="card">
+      <div class="naglowek-karty">
+        <h2>Obserwacje</h2>
+        <span id="licznik-kolejki" class="licznik"></span>
+      </div>
+      <p id="ostatnia-aktualizacja" class="hint"></p>
+      <ul id="lista-obserwacji" class="obserwacje"><li>Wczytywanie…</li></ul>
+    </section>
+
+    <section class="card szeroka">
+      <h2>Atlas gatunków</h2>
+      <div id="gatunki" class="atlas"></div>
+      <p id="pamiec" class="hint"></p>
+    </section>
+
+    <!-- ============ PANEL TESTÓW (nie edytuj – sprawdza Twoją pracę) ============ -->
+    <section id="panel" class="card szeroka panel" aria-live="polite"></section>
+  </main>
+
+  <!-- Panel ładuje się pierwszy, żeby przygotować środowisko testów -->
+  <script src="js/panel-testow.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

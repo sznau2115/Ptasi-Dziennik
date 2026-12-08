@@ -1,0 +1,16 @@
+{
+  "id": "/ptasi-dziennik",
+  "name": "Ptasi Dziennik – obserwacje ptaków",
+  "short_name": "Ptaki",
+  "description": "Notuj obserwacje ptaków w terenie, także bez zasięgu.",
+  "lang": "pl",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#1f4e3d",
+  "background_color": "#f3f6f1",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
